@@ -214,7 +214,7 @@ Likes: automating boring things, breaking (then fixing) systems, CTFs.`),
       desc: "list directories",
       run: (args) => {
         if (args[0] === "projects") return COMMANDS.projects.run();
-        print(`<span class="t-pur">experience/</span>  <span class="t-pur">projects/</span>  <span class="t-pur">skills/</span>  resume.txt  secrets.txt`);
+        print(`<span class="t-pur">experience/</span>  <span class="t-pur">projects/</span>  <span class="t-pur">skills/</span>  resume.pdf  resume.txt  secrets.txt`);
       },
     },
     projects: {
@@ -253,6 +253,15 @@ web         ${bar(6)}  React, Angular, Node.js
 data        ${bar(6)}  PostgreSQL, MySQL, SQLite, scikit-learn`);
       },
     },
+    resume: {
+      desc: "open my résumé (PDF)",
+      run: () => {
+        COMMANDS.experience.run();
+        print(`
+opening ${link("resume.pdf", "resume.pdf")} in a new tab…`);
+        window.open("resume.pdf", "_blank", "noopener");
+      },
+    },
     contact: {
       desc: "get in touch",
       run: () => print(
@@ -266,7 +275,7 @@ twitter   ${link("https://x.com/RayanJini", "@RayanJini")}`),
       run: (args) => {
         const f = args[0];
         if (!f) return print("usage: cat &lt;file&gt;", "t-err");
-        if (f === "resume.txt") return COMMANDS.experience.run();
+        if (f === "resume.txt" || f === "resume.pdf") return COMMANDS.resume.run();
         if (f === "secrets.txt") return print("cat: secrets.txt: Permission denied. Nice try though 😉", "t-err");
         print(`cat: ${esc(f)}: No such file or directory`, "t-err");
       },
