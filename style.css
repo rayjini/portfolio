@@ -728,7 +728,7 @@ body {
   background: rgba(5, 8, 24, 0.78); backdrop-filter: blur(8px);
   clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
 }
-.scene-menu button {
+.scene-menu button, .scene-menu a {
   display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 0.55rem; align-items: center; text-align: left;
   padding: 0.45rem 1rem 0.45rem 0.7rem; border: 0; cursor: pointer; white-space: nowrap; color: var(--text);
   background: rgba(255, 255, 255, 0.05); font-family: var(--display); text-transform: uppercase;
@@ -740,9 +740,9 @@ body {
 }
 .scene-menu b { font-weight: 800; font-style: italic; font-size: 1rem; letter-spacing: 0.03em; line-height: 1.1; }
 .scene-menu small { font-weight: 600; font-size: 0.75rem; letter-spacing: 0.08em; color: var(--muted); line-height: 1.1; }
-.scene-menu button:hover, .scene-menu button:focus-visible, .scene-menu button.hl { background: var(--accent); color: #0b1108; outline: none; }
-.scene-menu button:hover small, .scene-menu button:focus-visible small, .scene-menu button.hl small { color: #2a2410; }
-.scene-menu button:hover kbd, .scene-menu button.hl kbd { color: #0b1108; border-color: rgba(0, 0, 0, 0.4); }
+.scene-menu button:hover, .scene-menu button:focus-visible, .scene-menu button.hl, .scene-menu a:hover, .scene-menu a:focus-visible { background: var(--accent); color: #0b1108; outline: none; }
+.scene-menu button:hover small, .scene-menu button:focus-visible small, .scene-menu button.hl small, .scene-menu a:hover small, .scene-menu a:focus-visible small { color: #2a2410; }
+.scene-menu button:hover kbd, .scene-menu button.hl kbd, .scene-menu a:hover kbd { color: #0b1108; border-color: rgba(0, 0, 0, 0.4); }
 .scene-scroll {
   position: absolute; left: 50%; bottom: 0.9rem; transform: translateX(-50%); z-index: 2;
   font: 700 0.85rem var(--display); text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted);

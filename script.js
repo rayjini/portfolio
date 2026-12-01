@@ -599,11 +599,13 @@ twitter   ${link("https://x.com/RayanJini", "@RayanJini")}`),
     el.addEventListener("click", () => open(el.dataset.open));
     el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(el.dataset.open); } });
   });
-  // number keys 1-6 open panels while the room is on screen
+  // number keys 1-6 open panels while the room is on screen, 7 opens the résumé
   window.addEventListener("keydown", (e) => {
     if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest("input, textarea, [contenteditable]")) return;
     const i = "123456".indexOf(e.key);
-    if (i >= 0 && scene.getBoundingClientRect().bottom > 0) open(ORDER[i]);
+    if (scene.getBoundingClientRect().bottom <= 0) return;
+    if (i >= 0) open(ORDER[i]);
+    else if (e.key === "7" && !document.querySelector("dialog[open]")) window.open("resume.pdf", "_blank", "noopener");
   });
 
   // floating label over the hovered hotspot
