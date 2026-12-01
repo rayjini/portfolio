@@ -440,44 +440,60 @@
           <span class="crest logo"><img src="images/kinaxis.svg" alt="Kinaxis logo" width="134" height="34"></span>
           <div class="job-body">
             <div class="job-head">
-              <h3>Software Developer Intern</h3>
+              <h3>Software Engineer Intern</h3>
               <span class="mono date">Winter 2027</span>
             </div>
-            <p class="org">Kinaxis · Ottawa, ON <span class="xfer in">Incoming</span></p>
-            <p class="job-desc">Joining in January 2027 for DevOps work: Infrastructure as Code, CI/CD and cloud automation with Terraform, GitOps and ArgoCD.</p>
+            <p class="org">Kinaxis · Cloud Engineering Team · Ottawa, ON <span class="xfer in">Incoming</span></p>
+            <ul>
+              <li>Joining in January 2027 for <b>DevOps</b> work: <b>Infrastructure as Code</b>, CI/CD and cloud automation with <b>Terraform</b>, <b>GitOps</b> and <b>ArgoCD</b> for <b>Kubernetes</b></li>
+            </ul>
           </div>
         </li>
         <li class="job">
           <span class="crest logo"><img src="images/goc-flag.svg" alt="Government of Canada" width="156" height="76"></span>
           <div class="job-body">
             <div class="job-head">
-              <h3>Software Developer Intern</h3>
+              <h3>Software Engineer Intern</h3>
               <span class="mono date">Jan 2026 – Aug 2026</span>
             </div>
             <p class="org">Shared Services Canada · Ottawa, ON <span class="xfer ">Loan · 8 mo</span></p>
-            <p class="job-desc">Automated deployment of containerized services with Kubernetes, Ansible and GitLab CI/CD, cutting provisioning from hours to minutes.</p>
+            <ul>
+              <li>Owned automation of deployment and configuration management across <b>10+ containerized services</b> using <b>Kubernetes and Ansible</b>, cutting provisioning time <b>from 2–4 hours to under 15 minutes (~90% reduction)</b></li>
+              <li>Designed and shipped <b>Traefik</b> as a reverse proxy and load balancer across backend servers, enabling <b>zero-downtime deployments</b> and <b>doubling request throughput</b> under peak load</li>
+              <li>Built and stood up <b>GitLab Runner</b> for shared CI/CD pipelines, reducing average release cycle time by <b>~70%</b> and removing manual deployment bottlenecks for <b>5+ engineers</b></li>
+              <li>Containerized <b>multiple production applications</b> with <b>Docker</b> and orchestrated rolling updates across <b>VMware vSphere</b> VMs, standardizing dev-to-prod workflows to achieve <b>99%+ uptime</b> in a classified enterprise environment</li>
+              <li>Used <b>Claude Code</b> as a daily coding partner to write and refactor infrastructure-as-code and debug failed deployments, reviewing and testing all changes before release</li>
+            </ul>
           </div>
         </li>
         <li class="job">
           <span class="crest logo"><img src="images/goc-flag.svg" alt="Government of Canada" width="156" height="76"></span>
           <div class="job-body">
             <div class="job-head">
-              <h3>Cybersecurity Specialist Intern</h3>
+              <h3>Security Engineer Intern</h3>
               <span class="mono date">Sep 2024 – Apr 2025</span>
             </div>
             <p class="org">National Defence (DND) · Gatineau, QC <span class="xfer ">Loan · 8 mo</span></p>
-            <p class="job-desc">Ran security assessments on naval communication systems and led remediation of critical configuration gaps.</p>
+            <ul>
+              <li>Ran independent <b>security assessments of 3+ naval communication systems</b>, identifying <b>20+ critical configuration gaps</b> and driving targeted <b>remediation measures</b> end-to-end</li>
+              <li>Applied the <b>Cybersecurity Risk Management Process (CS RMP)</b> to research and document risk across classified systems, producing formal reports that informed decisions for senior stakeholders</li>
+              <li>Authored a <b>structured remediation plan</b> addressing vulnerabilities across <b>3+ platforms</b>, cutting overall risk exposure by an estimated <b>40%</b> based on residual risk scoring</li>
+            </ul>
           </div>
         </li>
         <li class="job">
           <span class="crest logo"><img src="images/goc-flag.svg" alt="Government of Canada" width="156" height="76"></span>
           <div class="job-body">
             <div class="job-head">
-              <h3>Software Developer Intern</h3>
+              <h3>Software Engineer Intern</h3>
               <span class="mono date">Feb 2024 – Apr 2024</span>
             </div>
-            <p class="org">Canada Revenue Agency · Ottawa, ON <span class="xfer ">Loan · 3 mo</span></p>
-            <p class="job-desc">Built a DHCP traffic monitoring workflow that found and removed rogue routers across CRA sites.</p>
+            <p class="org">Canada Revenue Agency (CRA) · Ottawa, ON <span class="xfer ">Loan · 3 mo</span></p>
+            <ul>
+              <li>Detected and removed <b>6+ rogue routers</b> across <b>multiple CRA sites</b> by building a <b>DHCP traffic monitoring</b> workflow, closing unauthorized access points and hardening the network perimeter</li>
+              <li>Wrote a <b>PowerShell</b> automation script to analyze <b>DHCP traffic</b> across the enterprise network, making rogue-device detection repeatable across sites</li>
+              <li>Collaborated on <b>vulnerability remediation</b> across enterprise systems, patching security gaps and deploying updated protocols to strengthen network defenses</li>
+            </ul>
           </div>
         </li>
       </ol>
@@ -507,8 +523,8 @@
             </span>
           </div>
           <h3>Detection Engineering Lab</h3>
-          <p>Home detection lab: a Sysmon-instrumented Windows VM shipping logs to a SIEM, attacked with Atomic Red Team. Sigma rules mapped to MITRE ATT&amp;CK run through a detection-as-code CI pipeline that lints, validates, tests against sample logs and converts with pySigma.</p>
-          <div class="tags"><span>Sigma</span><span>Sysmon</span><span>MITRE ATT&amp;CK</span><span>Python</span><span>GitHub Actions</span></div>
+          <p>Multi-machine Windows/Linux homelab streaming Sysmon telemetry into a Wazuh/Elastic SIEM, attacked with Atomic Red Team. Sigma rules mapped to MITRE ATT&amp;CK run through a detection-as-code CI pipeline that lints, validates, tests against sample logs and converts with pySigma.</p>
+          <div class="tags"><span>Wazuh</span><span>Elastic</span><span>Sigma</span><span>Sysmon</span><span>MITRE ATT&amp;CK</span><span>Python</span><span>GitHub Actions</span></div>
         </article>
         <article class="card tilt">
           <div class="card-top">
@@ -567,14 +583,28 @@
 
     <!-- Education & certs -->
     <section id="education" class="section reveal">
-      <h2 class="section-title"><span class="mono accent">05</span> Education</h2>
+      <h2 class="section-title"><span class="mono accent">05</span> Education &amp; Certifications</h2>
       <div class="edu">
         <div class="edu-item">
           <span class="crest logo"><img src="images/carleton.svg" alt="Carleton University logo" width="149" height="40"></span>
           <span class="mono date">Expected Dec 2027</span>
           <h3>Carleton University</h3>
-          <p>B.Sc. Computer Science — Cybersecurity Stream</p>
-          <p class="muted">Object-Oriented Programming · Operating Systems · Data Structures &amp; Algorithms</p>
+          <p>B.Sc. Computer Science — Cybersecurity Stream · <strong>GPA 3.4/4.0</strong></p>
+          <p class="muted">Object-Oriented Programming (C++) · Data Structures &amp; Algorithms · Operating Systems</p>
+        </div>
+      </div>
+      <div class="edu">
+        <div class="edu-item cert">
+          <span class="mono date">Certification</span>
+          <h3>SANS SEC566</h3>
+          <p>Implementing and Auditing Security Frameworks and Controls</p>
+          <p class="muted">Industry certification covering compliance frameworks, risk management and enterprise security governance.</p>
+        </div>
+        <div class="edu-item cert">
+          <span class="mono date">Top 5 of 50 · $300</span>
+          <h3>BSides Ottawa CTF</h3>
+          <p>DND Team, 6 members</p>
+          <p class="muted">Ranked top 5 of 50 teams solving cryptography, reverse engineering and network forensics challenges.</p>
         </div>
       </div>
     </section>
@@ -599,7 +629,7 @@
 
   <footer class="mono">
     <p><span class="ft">FT</span> Built by Rayan Ourdjini</p>
-    <p class="credits">Trophy icons via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:FIFA_World_Cup.png" target="_blank" rel="noopener">World Cup</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:UEFA_-_Champions_League.png" target="_blank" rel="noopener">Champions League</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Bal%C3%B3n_de_oro.png" target="_blank" rel="noopener">Ballon d&#39;Or</a>.</p>
+    <p class="credits">Trophy icons via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:FIFA_World_Cup.png" target="_blank" rel="noopener">World Cup</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:UEFA_-_Champions_League.png" target="_blank" rel="noopener">Champions League</a> by Brgesto (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Bal%C3%B3n_de_oro.png" target="_blank" rel="noopener">Ballon d&#39;Or</a> (public domain).</p>
   </footer>
 
 

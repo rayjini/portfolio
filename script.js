@@ -149,9 +149,9 @@ const SKILLS = [
   ["TypeScript", "lang", 80], ["SQL", "lang", 83], ["HTML / CSS", "lang", 86],
   ["Docker", "infra", 90], ["Kubernetes", "infra", 88], ["Ansible", "infra", 87], ["Traefik", "infra", 80],
   ["VMware vSphere", "infra", 80], ["GitLab CI/CD", "infra", 88], ["AWS", "infra", 80], ["Nlyte DCIM", "infra", 79],
-  ["Git", "infra", 90], ["Linux (Ubuntu, Kali)", "infra", 87],
+  ["Git", "infra", 90], ["Linux (Ubuntu, Kali)", "infra", 87], ["Windows", "infra", 85], ["Jira", "infra", 82], ["VS Code", "infra", 88],
   ["Wireshark", "sec", 85], ["Risk Management (CS RMP)", "sec", 80], ["Security Assessment", "sec", 84],
-  ["SANS SEC566", "sec", 80], ["Network Forensics", "sec", 80], ["Cryptography", "sec", 80],
+  ["SANS SEC566", "sec", 80], ["Network Forensics", "sec", 80], ["Cryptography", "sec", 80], ["Wazuh / Elastic SIEM", "sec", 80], ["Sysmon", "sec", 80],
   ["React.js", "web", 80], ["Angular", "web", 79], ["Node.js", "web", 80], ["Qt", "web", 80],
   ["PostgreSQL", "data", 80], ["MySQL", "data", 80], ["SQLite", "data", 80], ["scikit-learn", "data", 79],
   ["Claude Code", "data", 92], ["Cursor", "data", 85],
@@ -205,8 +205,9 @@ const SKILLS = [
       run: () => print(
 `<span class="t-acc">Rayan Ourdjini</span>
 CS (Cybersecurity) student at Carleton University, graduating Dec 2027.
-Software dev intern at Shared Services Canada — Kubernetes, Ansible, Docker, CI/CD.
-Previously cybersecurity at National Defence and networking at the CRA.
+Incoming software engineer intern at Kinaxis (Cloud Engineering), Winter 2027.
+Previously DevOps at Shared Services Canada — Kubernetes, Ansible, Docker, CI/CD.
+Before that, security at National Defence and networking at the CRA.
 Likes: automating boring things, breaking (then fixing) systems, CTFs.`),
     },
     "ls": {
@@ -231,13 +232,13 @@ Likes: automating boring things, breaking (then fixing) systems, CTFs.`),
     experience: {
       desc: "work history",
       run: () => print(
-`<span class="t-yel">2027</span>  Software Developer Intern      <span class="t-dim">Kinaxis</span>
+`<span class="t-yel">2027</span>  Software Engineer Intern       <span class="t-dim">Kinaxis · Cloud Engineering</span>
       ↳ starting Jan 2027 · DevOps: IaC, CI/CD, Terraform, GitOps, ArgoCD
-<span class="t-yel">2026</span>  Software Developer Intern      <span class="t-dim">Shared Services Canada</span>
+<span class="t-yel">2026</span>  Software Engineer Intern       <span class="t-dim">Shared Services Canada</span>
       ↳ provisioning 2–4h → &lt;15min, release cycles −70%, 99%+ uptime
-<span class="t-yel">2024</span>  Cybersecurity Specialist Intern <span class="t-dim">National Defence</span>
+<span class="t-yel">2024</span>  Security Engineer Intern       <span class="t-dim">National Defence</span>
       ↳ 20+ critical gaps found, ~40% risk reduction
-<span class="t-yel">2024</span>  Software Developer Intern      <span class="t-dim">Canada Revenue Agency</span>
+<span class="t-yel">2024</span>  Software Engineer Intern       <span class="t-dim">Canada Revenue Agency</span>
       ↳ 6+ rogue routers found via DHCP monitoring`),
     },
     skills: {
@@ -247,7 +248,7 @@ Likes: automating boring things, breaking (then fixing) systems, CTFs.`),
         print(
 `languages   ${bar(8)}  Java, C, C++, Python, JS/TS, SQL
 devops      ${bar(9)}  Docker, Kubernetes, Ansible, Traefik, GitLab CI
-security    ${bar(8)}  risk mgmt, assessments, Wireshark, CTFs
+security    ${bar(8)}  risk mgmt, assessments, SIEM, SEC566, CTFs
 web         ${bar(6)}  React, Angular, Node.js
 data        ${bar(6)}  PostgreSQL, MySQL, SQLite, scikit-learn`);
       },

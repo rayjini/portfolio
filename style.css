@@ -598,6 +598,7 @@ footer .ft { display: inline-block; margin-right: 0.6rem; padding: 0.15rem 0.6re
 .edu-item .crest.logo { width: 78px; height: 44px; padding: 4px 8px 12px; }
 .edu-item { padding-left: 7rem; }
 @media (max-width: 640px) { .edu-item { padding-left: 1.5rem; } }
+.edu-item.cert { padding-left: 1.5rem; }
 img.pcard-club { width: 26px; height: auto; padding: 0; background: none; clip-path: none; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.6)); }
 
 /* ---------- Readability ---------- */
